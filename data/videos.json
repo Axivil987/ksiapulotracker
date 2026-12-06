@@ -4180,6 +4180,37 @@
    "status": "pending",
    "source": "heuristic",
    "places": 0
+  },
+  "C3r_-S7Yqy8": {
+   "id": "C3r_-S7Yqy8",
+   "title": "Chleb za 50 zł na jarmarku xd",
+   "date": "2026-12-06T19:46:52+00:00",
+   "status": "pending",
+   "source": "heuristic",
+   "places": 0
+  },
+  "XIHvwIvkfdU": {
+   "id": "XIHvwIvkfdU",
+   "title": "1 pieróg za 10zł na jarmarku Magdy Gessler",
+   "date": "2026-12-06T11:46:02-08:00",
+   "status": "skipped",
+   "reason": "short"
+  },
+  "5hy53lcUyas": {
+   "id": "5hy53lcUyas",
+   "title": "Suchy szaszłyk za 85 zł na jarmarku. Oni powariowali",
+   "date": "2026-12-06T19:44:47+00:00",
+   "status": "pending",
+   "source": "heuristic",
+   "places": 0
+  },
+  "1ttUSj1nttk": {
+   "id": "1ttUSj1nttk",
+   "title": "PRZEZ TAKIE STOISKA LUDZIE NIE LUBIĄ JARMARKÓW. CO TO MA BYĆ?!",
+   "date": "2026-12-06T17:24:05+00:00",
+   "status": "pending",
+   "source": "heuristic",
+   "places": 0
   }
  }
 }
