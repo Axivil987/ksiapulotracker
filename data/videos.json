@@ -4243,6 +4243,38 @@
    "status": "pending",
    "source": "heuristic",
    "places": 0
+  },
+  "E9VD8ZSOrqU": {
+   "id": "E9VD8ZSOrqU",
+   "title": "ODKLEJKA u CHAJZERA: TATAR 90zł",
+   "date": "2026-12-13T20:49:39+00:00",
+   "status": "pending",
+   "source": "heuristic",
+   "places": 0
+  },
+  "m3JJO6OnOd4": {
+   "id": "m3JJO6OnOd4",
+   "title": "test pizzy Filipa Chajzera",
+   "date": "2026-12-13T18:06:21+00:00",
+   "status": "pending",
+   "source": "heuristic",
+   "places": 0
+  },
+  "qg8ocjWhJfI": {
+   "id": "qg8ocjWhJfI",
+   "title": "55zł zupinka bździnka u Chajzera",
+   "date": "2026-12-13T18:05:21+00:00",
+   "status": "pending",
+   "source": "heuristic",
+   "places": 0
+  },
+  "26O_vivBK_8": {
+   "id": "26O_vivBK_8",
+   "title": "RESTAURACJA PAŃSTWA CHAJZERÓW czyli najdroższa pizza w Polsce?",
+   "date": "2026-12-13T17:27:00+00:00",
+   "status": "pending",
+   "source": "heuristic",
+   "places": 0
   }
  }
 }
